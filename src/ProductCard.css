@@ -1,0 +1,36 @@
+.product-card {
+  max-width: 320px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-family: sans-serif;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  background: #f5f5f5;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.product-title { margin: 0 0 8px; }
+.product-price { font-size: 1.5rem; font-weight: bold; margin: 0; }
+.product-discount { color: #2e7d32; margin: 4px 0 12px; }
+
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  margin-right: 6px;
+  border-radius: 12px;
+  background: #eee;
+  font-size: 0.85rem;
+}
+
+/* Applied only to the first tag via @first */
+.tag-first {
+  background: #1976d2;
+  color: #fff;
+}
